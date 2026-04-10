@@ -1,6 +1,6 @@
-package co.blumeplugins.templateforgemod.block.entity;
+package co.blumeplugins.glitchmod.block.entity;
 
-import co.blumeplugins.templateforgemod.TemplateForgeMod;
+import co.blumeplugins.glitchmod.GlitchMod;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
@@ -8,7 +8,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 public class ModBlockEntities {
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
-            DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, TemplateForgeMod.MOD_ID);
+            DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, GlitchMod.MOD_ID);
 
     // Example block entity registration:
     // public static final RegistryObject<BlockEntityType<MyBlockEntity>> MY_BLOCK_ENTITY =

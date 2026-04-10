@@ -1,6 +1,6 @@
-package co.blumeplugins.templateforgemod.entity;
+package co.blumeplugins.glitchmod.entity;
 
-import co.blumeplugins.templateforgemod.TemplateForgeMod;
+import co.blumeplugins.glitchmod.GlitchMod;
 import net.minecraft.world.entity.EntityType;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
@@ -8,7 +8,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 
 public class ModEntities {
     public static final DeferredRegister<EntityType<?>> ENTITY_TYPES =
-            DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, TemplateForgeMod.MOD_ID);
+            DeferredRegister.create(ForgeRegistries.ENTITY_TYPES, GlitchMod.MOD_ID);
 
     // Example entity registration:
     // public static final RegistryObject<EntityType<MyEntity>> MY_ENTITY =

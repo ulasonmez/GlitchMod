@@ -1,4 +1,4 @@
-package co.blumeplugins.templateforgemod.datagen;
+package co.blumeplugins.glitchmod.datagen;
 
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.FinishedRecipe;

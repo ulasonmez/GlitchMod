@@ -1,6 +1,6 @@
-package co.blumeplugins.templateforgemod.datagen;
+package co.blumeplugins.glitchmod.datagen;
 
-import co.blumeplugins.templateforgemod.block.ModBlocks;
+import co.blumeplugins.glitchmod.block.ModBlocks;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.loot.BlockLootSubProvider;
 import net.minecraft.data.loot.LootTableProvider;
@@ -25,8 +25,7 @@ public class ModLootTableProvider {
 
         @Override
         protected void generate() {
-            // Example: drop the block itself when broken.
-            // dropSelf(ModBlocks.EXAMPLE_BLOCK.get());
+            dropSelf(ModBlocks.GLITCH_BLOCK.get());
         }
 
         @Override

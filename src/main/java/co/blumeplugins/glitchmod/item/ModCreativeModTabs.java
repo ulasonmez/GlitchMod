@@ -1,7 +1,7 @@
-package co.blumeplugins.templateforgemod.item;
+package co.blumeplugins.glitchmod.item;
 
-import co.blumeplugins.templateforgemod.TemplateForgeMod;
-import co.blumeplugins.templateforgemod.block.ModBlocks;
+import co.blumeplugins.glitchmod.GlitchMod;
+import co.blumeplugins.glitchmod.block.ModBlocks;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
 import net.minecraft.world.item.CreativeModeTab;
@@ -11,16 +11,16 @@ import net.minecraftforge.registries.RegistryObject;
 
 public class ModCreativeModTabs {
     public static final DeferredRegister<CreativeModeTab> CREATIVE_MODE_TABS =
-            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, TemplateForgeMod.MOD_ID);
+            DeferredRegister.create(Registries.CREATIVE_MODE_TAB, GlitchMod.MOD_ID);
 
     // Example creative tab. Add new items/blocks inside the displayItems consumer.
     public static final RegistryObject<CreativeModeTab> BASEFORGEMOD_TAB = CREATIVE_MODE_TABS.register("baseforgemod_tab",
             () -> CreativeModeTab.builder()
-                    .icon(() -> ModItems.EXAMPLE_ITEM.get().getDefaultInstance())
+                    .icon(() -> ModItems.ERROR.get().getDefaultInstance())
                     .title(Component.translatable("creativetab.baseforgemod_tab"))
                     .displayItems((parameters, output) -> {
-                        output.accept(ModItems.EXAMPLE_ITEM.get());
-                        output.accept(ModBlocks.EXAMPLE_BLOCK.get().asItem());
+                        output.accept(ModItems.ERROR.get());
+                        output.accept(ModBlocks.GLITCH_BLOCK.get().asItem());
                     })
                     .build());
 

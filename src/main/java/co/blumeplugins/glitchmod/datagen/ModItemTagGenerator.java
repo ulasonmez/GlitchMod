@@ -1,6 +1,6 @@
-package co.blumeplugins.templateforgemod.datagen;
+package co.blumeplugins.glitchmod.datagen;
 
-import co.blumeplugins.templateforgemod.TemplateForgeMod;
+import co.blumeplugins.glitchmod.GlitchMod;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
@@ -15,7 +15,7 @@ public class ModItemTagGenerator extends ItemTagsProvider {
     public ModItemTagGenerator(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider,
                                CompletableFuture<TagLookup<Block>> blockTags,
                                @Nullable ExistingFileHelper existingFileHelper) {
-        super(output, lookupProvider, blockTags, TemplateForgeMod.MOD_ID, existingFileHelper);
+        super(output, lookupProvider, blockTags, GlitchMod.MOD_ID, existingFileHelper);
     }
 
     @Override

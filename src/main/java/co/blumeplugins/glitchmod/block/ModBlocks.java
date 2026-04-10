@@ -1,7 +1,7 @@
-package co.blumeplugins.templateforgemod.block;
+package co.blumeplugins.glitchmod.block;
 
-import co.blumeplugins.templateforgemod.TemplateForgeMod;
-import co.blumeplugins.templateforgemod.item.ModItems;
+import co.blumeplugins.glitchmod.GlitchMod;
+import co.blumeplugins.glitchmod.item.ModItems;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -15,10 +15,10 @@ import java.util.function.Supplier;
 
 public class ModBlocks {
     public static final DeferredRegister<Block> BLOCKS =
-            DeferredRegister.create(ForgeRegistries.BLOCKS, TemplateForgeMod.MOD_ID);
+            DeferredRegister.create(ForgeRegistries.BLOCKS, GlitchMod.MOD_ID);
 
     // Example block registration. Use registerBlock so a BlockItem is created automatically.
-    public static final RegistryObject<Block> EXAMPLE_BLOCK = registerBlock("example_block",
+    public static final RegistryObject<Block> GLITCH_BLOCK = registerBlock("glitch_block",
             () -> new Block(BlockBehaviour.Properties.of().strength(2f)));
 
     private static <T extends Block> RegistryObject<T> registerBlock(String name, Supplier<T> block) {
